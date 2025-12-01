@@ -1,0 +1,7 @@
+streamlit
+crewai
+langchain
+langchain-community
+ollama
+unstructured[pdf]
+spacy
